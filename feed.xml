@@ -6,7 +6,7 @@
     <atom:link href="https://johnwlockwood.github.io/podcast-ca307yc2hh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private AI-generated two-host audio walkthroughs of knowledge graphs and articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:49:49 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:51:35 -0800</lastBuildDate>
     <itunes:author>John Lockwood</itunes:author>
     <itunes:summary>Private AI-generated two-host audio walkthroughs of knowledge graphs and articles.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,17 @@
       <title>John's Deep Dives</title>
       <link>https://johnwlockwood.github.io/podcast-ca307yc2hh/</link>
     </image>
+    <item>
+      <title>AI’s 2027 Inflection: Swarms, Science, and a World Falling Behind</title>
+      <description>In a December 17, 2026 X essay ("AI 10X acceleration in 2027"), entrepreneur and investor Elad Gil lays out a wide set of predictions for 2027 and beyond—while noting up front that many will turn out wrong. In this deep dive, we trace the essay's connected hypotheses: exponential capability growth outpacing human understanding and deployment, a three-tier split in AI adoption, capital converting into compute, enterprises rewiring around coordinated agent swarms, decades of software security debt, stacked S-curves and recursive self-improvement, AI taste, and AI-verticalized biopharma alongside biohacking and biosafety chokepoints. All forecasts and examples are presented as the author's claims, not established outcomes or investment advice. Built from an IntuiBloom knowledge graph. Explore the IntuiBloom graph: https://www.IntuiBloom.com/share/gbOVA_-vSVHYT6IrHFdnKRJDmYtjARI3x0F0x5O1l5Y=</description>
+      <itunes:summary>In a December 17, 2026 X essay ("AI 10X acceleration in 2027"), entrepreneur and investor Elad Gil lays out a wide set of predictions for 2027 and beyond—while noting up front that many will turn out wrong. In this deep dive, we trace the essay's connected hypotheses: exponential capability growth outpacing human understanding and deployment, a three-tier split in AI adoption, capital converting into compute, enterprises rewiring around coordinated agent swarms, decades of software security debt, stacked S-curves and recursive self-improvement, AI taste, and AI-verticalized biopharma alongside biohacking and biosafety chokepoints. All forecasts and examples are presented as the author's claims, not established outcomes or investment advice. Built from an IntuiBloom knowledge graph. Explore the IntuiBloom graph: https://www.IntuiBloom.com/share/gbOVA_-vSVHYT6IrHFdnKRJDmYtjARI3x0F0x5O1l5Y=</itunes:summary>
+      <enclosure url="https://pub-b80d22a0a8374ed28b57fadd449cf9dc.r2.dev/episodes/ai-2027-inflection-eladgil.mp3" length="24901215" type="audio/mpeg"/>
+      <guid isPermaLink="false">455291cd-4bdc-4fbc-be0f-7b5e57e17b2b</guid>
+      <pubDate>Thu, 17 Dec 2026 15:51:35 -0800</pubDate>
+      <itunes:duration>25:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>What Warren Buffett Told Airbnb’s Founder About Brands, Trust, and Disruption</title>
       <description>In 2014, Brian Chesky flew to Omaha for what was supposed to be a one-hour lunch with Warren Buffett, and the lunch turned into four hours. In this deep dive on Chesky's (@bchesky) X post of December 2, 2026, we walk through the email Chesky wrote to the Airbnb team right afterward: why the meeting happened, the unshowy office, Buffett's reported habits and lifestyle, and the advice Chesky recalls about happy customers and investing in the brand. The Coca-Cola and See's Candy examples, the BlackBerry joke, the Disney story, and the closing thought about people as brands are presented as Chesky's recollection, not as independently verified facts. This is not investment advice. Built from an IntuiBloom knowledge graph. Explore the IntuiBloom graph: https://www.IntuiBloom.com/share/ugJIFRMIlnzUQtbueTh15mcd1nhJx2c8hoLWqE3D5Qc=</description>
