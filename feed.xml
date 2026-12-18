@@ -6,7 +6,7 @@
     <atom:link href="https://johnwlockwood.github.io/podcast-ca307yc2hh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private AI-generated two-host audio walkthroughs of knowledge graphs and articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:51:35 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:43:34 -0800</lastBuildDate>
     <itunes:author>John Lockwood</itunes:author>
     <itunes:summary>Private AI-generated two-host audio walkthroughs of knowledge graphs and articles.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -19,6 +19,17 @@
       <title>John's Deep Dives</title>
       <link>https://johnwlockwood.github.io/podcast-ca307yc2hh/</link>
     </image>
+    <item>
+      <title>When AI Builds the Product, Who’s Still the Engineer?</title>
+      <description>Harris (@harris_p10) posted a December 17, 2026 month-by-month recollection of drinks with product engineers at Meta and other big tech companies, looking back on a year none of them, the author says, came close to predicting. In this deep dive we follow that account from a chat assistant inside a code editor, through Claude Code and voice-driven agents, to a November in which the author says they had not read a line of code while features rolled out to more than three hundred million daily users. The timeline, the layoffs line, the friend who left tech, and the claim that software engineering “completely died” are presented as the author’s account, not as independently verified events. Built from an IntuiBloom knowledge graph. Explore the IntuiBloom graph: https://www.IntuiBloom.com/share/Krp0aTiIrfrdgKxjFBGjeGABEvcexSLgdMkgYQaQS1k=</description>
+      <itunes:summary>Harris (@harris_p10) posted a December 17, 2026 month-by-month recollection of drinks with product engineers at Meta and other big tech companies, looking back on a year none of them, the author says, came close to predicting. In this deep dive we follow that account from a chat assistant inside a code editor, through Claude Code and voice-driven agents, to a November in which the author says they had not read a line of code while features rolled out to more than three hundred million daily users. The timeline, the layoffs line, the friend who left tech, and the claim that software engineering “completely died” are presented as the author’s account, not as independently verified events. Built from an IntuiBloom knowledge graph. Explore the IntuiBloom graph: https://www.IntuiBloom.com/share/Krp0aTiIrfrdgKxjFBGjeGABEvcexSLgdMkgYQaQS1k=</itunes:summary>
+      <enclosure url="https://pub-b80d22a0a8374ed28b57fadd449cf9dc.r2.dev/episodes/when-ai-builds-the-product-harris-p10.mp3" length="21919912" type="audio/mpeg"/>
+      <guid isPermaLink="false">e349dc60-0531-4702-928a-57d3b5a741b0</guid>
+      <pubDate>Fri, 18 Dec 2026 11:43:34 -0800</pubDate>
+      <itunes:duration>22:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>AI’s 2027 Inflection: Swarms, Science, and a World Falling Behind</title>
       <description>In a December 17, 2026 X essay ("AI 10X acceleration in 2027"), entrepreneur and investor Elad Gil lays out a wide set of predictions for 2027 and beyond—while noting up front that many will turn out wrong. In this deep dive, we trace the essay's connected hypotheses: exponential capability growth outpacing human understanding and deployment, a three-tier split in AI adoption, capital converting into compute, enterprises rewiring around coordinated agent swarms, decades of software security debt, stacked S-curves and recursive self-improvement, AI taste, and AI-verticalized biopharma alongside biohacking and biosafety chokepoints. All forecasts and examples are presented as the author's claims, not established outcomes or investment advice. Built from an IntuiBloom knowledge graph. Explore the IntuiBloom graph: https://www.IntuiBloom.com/share/gbOVA_-vSVHYT6IrHFdnKRJDmYtjARI3x0F0x5O1l5Y=</description>
